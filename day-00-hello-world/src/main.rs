@@ -6,4 +6,6 @@ fn main() {
 
     finley::say_hello();
     greetings::greet();
+
+    println!("Rust journey begins today.");
 }
