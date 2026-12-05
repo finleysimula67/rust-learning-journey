@@ -4,7 +4,7 @@ A day-by-day journey of learning Rust, practicing programming concepts, and buil
 
 ## About
 
-This repository documents my progress while learning Rust. Each day has a separate Cargo project containing the code and concepts I practice.
+This repository documents my progress while learning Rust. Each day has a separate Cargo project containing the code, notes, and concepts I practice.
 
 ## Learning Progress
 
@@ -12,7 +12,7 @@ This repository documents my progress while learning Rust. Each day has a separa
 |---|---|---|
 | Day 00 | Rust Setup, Hello World, Cargo and Modules | Completed |
 | Day 01 | Variables and Mutability | Completed |
-| Day 02 | Data Types | Upcoming |
+| Day 02 | Data Types (Integers, Floating-Point Numbers, Booleans) | In Progress |
 
 ## Repository Structure
 
@@ -28,6 +28,14 @@ rust-learning-journey/
 │   ├── README.md
 │   ├── Cargo.toml
 │   └── src/
+│
+├── day-02-data-types/
+│   ├── Cargo.toml
+│   ├── Cargo.lock
+│   ├── notes/
+│   │   └── theory.md
+│   └── src/
+│       └── main.rs
 │
 ├── README.md
 └── .gitignore
@@ -45,7 +53,7 @@ rust-learning-journey/
 Navigate to the desired day's directory:
 
 ```bash
-cd day-00-hello-world
+cd day-02-data-types
 ```
 
 Run the program:
@@ -54,7 +62,7 @@ Run the program:
 cargo run
 ```
 
-## Goal
+## Goals
 
 - Learn Rust fundamentals step by step.
 - Practice by writing small programs.
